@@ -70,6 +70,10 @@ nav a:hover{color:var(--teal)}
 .stack li{font-size:13px;padding:3px 9px;border-radius:99px;background:var(--tint);color:var(--ink)}
 .proj ul.pts{margin:0;padding-left:18px}
 .proj ul.pts li{margin-bottom:6px}
+.badge{display:inline-block;min-height:24px;font-size:14px}
+.badge img{display:block}
+.proj .badge{margin-top:auto}
+.badge+.more{margin-top:0}
 .proj .more{margin-top:auto;font-weight:600;text-decoration:none}
 .proj .more:hover{text-decoration:underline}
 .note{font-size:14px;color:var(--mut)}
@@ -190,6 +194,7 @@ footer .fine{font-size:13px;margin-top:36px;opacity:.8}
           <li>Built a 4-page Power BI dashboard on a star schema with a Calendar table and 10 DAX measures.</li>
           <li>Built a model ranking runs by failure risk. Its riskiest 10% failed 3.5 times as often as average, tested on later data than it was trained on.</li>
         </ul>
+        <a class="badge" href="https://github.com/mohamedyasseruk2-arch/ci-quality-analytics/actions/workflows/tests.yml" target="_blank" rel="noopener"><img src="https://github.com/mohamedyasseruk2-arch/ci-quality-analytics/actions/workflows/tests.yml/badge.svg" alt="Automated tests status for ci-quality-analytics" height="20" onerror="this.parentNode.textContent='See test runs on GitHub Actions'"></a>
         <a class="more" href="https://github.com/mohamedyasseruk2-arch/ci-quality-analytics" target="_blank" rel="noopener">View on GitHub</a>
       </div>
       <div class="shots" style="grid-column:1/-1" id="pbi"></div>
@@ -205,7 +210,8 @@ footer .fine{font-size:13px;margin-top:36px;opacity:.8}
         <li>95 pytest tests, including real FFmpeg renders, run by GitHub Actions on Python 3.10 and 3.12 on every push and pull request.</li>
       </ul>
       <div class="shots" style="grid-template-columns:minmax(0,1fr)" id="clipshot"></div>
-      <a class="more" href="https://github.com/mohamedyasseruk2-arch/ai-clip-generator" target="_blank" rel="noopener">View on GitHub</a>
+      <a class="badge" href="https://github.com/mohamedyasseruk2-arch/ai-clip-generator/actions/workflows/tests.yml" target="_blank" rel="noopener"><img src="https://github.com/mohamedyasseruk2-arch/ai-clip-generator/actions/workflows/tests.yml/badge.svg" alt="Automated tests status for ai-clip-generator" height="20" onerror="this.parentNode.textContent='See test runs on GitHub Actions'"></a>
+        <a class="more" href="https://github.com/mohamedyasseruk2-arch/ai-clip-generator" target="_blank" rel="noopener">View on GitHub</a>
     </article>
 
     <article class="proj">
@@ -217,7 +223,9 @@ footer .fine{font-size:13px;margin-top:36px;opacity:.8}
         <li>The output reproduces all 48 published statistics exactly, checked by 17 tests in CI.</li>
         <li>Behind my First-Class dissertation on mobile money and cash demand.</li>
       </ul>
-      <a class="more" href="https://github.com/mohamedyasseruk2-arch/cashless-paradox-pipeline" target="_blank" rel="noopener">View on GitHub</a>
+      <div class="shots" style="grid-template-columns:minmax(0,1fr)" id="cpishot"></div>
+      <a class="badge" href="https://github.com/mohamedyasseruk2-arch/cashless-paradox-pipeline/actions/workflows/tests.yml" target="_blank" rel="noopener"><img src="https://github.com/mohamedyasseruk2-arch/cashless-paradox-pipeline/actions/workflows/tests.yml/badge.svg" alt="Automated tests status for cashless-paradox-pipeline" height="20" onerror="this.parentNode.textContent='See test runs on GitHub Actions'"></a>
+        <a class="more" href="https://github.com/mohamedyasseruk2-arch/cashless-paradox-pipeline" target="_blank" rel="noopener">View on GitHub</a>
     </article>
 
     <article class="proj">
@@ -229,7 +237,8 @@ footer .fine{font-size:13px;margin-top:36px;opacity:.8}
         <li>Facial landmark regression with SIFT features.</li>
         <li>Fixed an error metric that compared pixels with standardised values. Each fix has a regression test.</li>
       </ul>
-      <a class="more" href="https://github.com/mohamedyasseruk2-arch/ml-spam-and-landmarks" target="_blank" rel="noopener">View on GitHub</a>
+      <a class="badge" href="https://github.com/mohamedyasseruk2-arch/ml-spam-and-landmarks/actions/workflows/tests.yml" target="_blank" rel="noopener"><img src="https://github.com/mohamedyasseruk2-arch/ml-spam-and-landmarks/actions/workflows/tests.yml/badge.svg" alt="Automated tests status for ml-spam-and-landmarks" height="20" onerror="this.parentNode.textContent='See test runs on GitHub Actions'"></a>
+        <a class="more" href="https://github.com/mohamedyasseruk2-arch/ml-spam-and-landmarks" target="_blank" rel="noopener">View on GitHub</a>
     </article>
 
     <article class="proj">
@@ -304,15 +313,16 @@ const draw=()=>{
   s.innerHTML=h;
 };
 const ro=new ResizeObserver(draw);ro.observe(s);
-const shots=[["img/powerbi_page1.png","Overview: 41,201 runs, failure and re-run rates, failure rate by workflow and by day"],["img/powerbi_page2.png","Flaky jobs: why gate jobs are excluded, and flaky events by job family"],["img/powerbi_page3.png","Recovery: how long main stays broken, by workflow"],["img/powerbi_page4.png","Failure-risk model: actual failure rate by predicted risk band"]];
-const clip=["img/clip_generator.png","The Streamlit app: AI-suggested clips with scores, editable start and end times, hooks and export settings"];
-shots.push(clip);
-document.getElementById('clipshot').innerHTML=`<button type="button" class="shot" data-i="${shots.length-1}"><img src="${clip[0]}" alt="${esc(clip[1])}" loading="lazy"><span>${esc(clip[1])}</span></button>`;
-const g=document.getElementById('pbi');
-g.innerHTML=shots.slice(0,4).map(([src,cap],i)=>`<button type="button" class="shot" data-i="${i}"><img src="${src}" alt="${esc(cap)}" loading="lazy"><span>Power BI page ${i+1}. ${esc(cap)}</span></button>`).join('');
+const galleries={
+pbi:[["img/powerbi_page1.png","Power BI overview: 41,201 runs, failure and re-run rates, failure rate by workflow and by day"],["img/powerbi_page2.png","Power BI flaky jobs: why gate jobs are excluded, and flaky events by job family"],["img/powerbi_page3.png","Power BI recovery: how long main stays broken, by workflow"],["img/powerbi_page4.png","Power BI failure-risk model: actual failure rate by predicted risk band"],["img/flaky_jobs.png","Python chart: runs where a job failed then passed on re-run, with gate jobs shown in grey"]],
+clipshot:[["img/clip_generator.png","The Streamlit app: AI-suggested clips with scores, editable start and end times, hooks and export settings"]],
+cpishot:[["img/cpi_rebasing.png","Real currency in circulation, Kenya: raw CPI (two base years mixed) against the pipeline's rebased output"]]};
 const dz=document.getElementById('zoom'),zi=document.getElementById('zimg'),zc=document.getElementById('zcap');
-const openShot=e=>{const b=e.target.closest('.shot');if(!b)return;const[src,cap]=shots[+b.dataset.i];zi.src=src;zi.alt=cap;zc.textContent=cap;if(dz.showModal)dz.showModal();else window.open(src);};
-g.addEventListener('click',openShot);document.getElementById('clipshot').addEventListener('click',openShot);
+for(const[id,list]of Object.entries(galleries)){
+  const g=document.getElementById(id);if(!g)continue;
+  g.innerHTML=list.map(([src,cap],i)=>`<button type="button" class="shot" data-i="${i}"><img src="${src}" alt="${esc(cap)}" loading="lazy"><span>${esc(cap)}</span></button>`).join('');
+  g.addEventListener('click',e=>{const b=e.target.closest('.shot');if(!b)return;const[src,cap]=list[+b.dataset.i];zi.src=src;zi.alt=cap;zc.textContent=cap;if(dz.showModal)dz.showModal();else window.open(src);});
+}
 document.getElementById('zclose').addEventListener('click',()=>dz.close());
 dz.addEventListener('click',e=>{if(e.target===dz)dz.close();});
 }
