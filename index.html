@@ -132,9 +132,7 @@ footer .fine{font-size:13px;margin-top:36px;opacity:.8}
   <b>Mohamed Ahmed</b>
   <a href="#about">About</a>
   <a href="#projects">Projects</a>
-  <a href="#experience">Experience</a>
-  <a href="#education">Education</a>
-  <a href="#skills">Skills</a>
+  <a href="#ai">How I build</a>
   <a href="#contact">Contact</a>
 </div></nav>
 
@@ -168,8 +166,8 @@ footer .fine{font-size:13px;margin-top:36px;opacity:.8}
 <section class="band" id="about"><div class="wrap about">
   <h2>About me</h2>
   <div>
-    <p>I studied finance and technology together at Sussex, and the overlap is where I like to work: money and business questions answered with data, and repetitive work handed to automation. My First-Class dissertation tested how mobile money changes cash demand, and most of the effort went into making the data trustworthy before any model ran on it.</p>
-    <p>Since July 2026 I have been building AI automations for clients as a freelancer. Before that I led a small sales team, ran a shop on my own while studying, and helped roll out an Oracle ERP system, so I know what the people using these tools actually need from them. I speak English and Arabic (native).</p>
+    <p>I like projects where money or business questions meet data and automation. Most of my work starts with messy data or a repetitive task and ends with something that is tested and easy to explain: a dashboard, a finding, or an AI tool someone actually uses.</p>
+    <p>Since July 2026 I have been building AI automations for clients as a freelancer. Most of the projects below are public on GitHub with their code, tests and results. My full experience and education are in my <a href="Mohamed_Ahmed_CV.pdf" target="_blank" rel="noopener">CV</a>.</p>
   </div>
 </div></section>
 
@@ -263,55 +261,6 @@ footer .fine{font-size:13px;margin-top:36px;opacity:.8}
   </div>
 </div></section>
 
-<section class="band" id="experience"><div class="wrap">
-  <div class="sec-head"><h2>Experience</h2><p>Automation work for clients now, with sales leadership, ERP implementation and customer-facing roles behind it.</p></div>
-  <div class="tl">
-    <div class="job"><time>Jul 2026 to now</time><div><h3>Freelance AI &amp; Automation Developer</h3><p class="org">Independent</p><ul>
-      <li>Built and deployed an AI customer chatbot in n8n, powered by Google Gemini, that answers customers on Telegram and WhatsApp.</li>
-      <li>Produced two AI-generated product photoshoot campaigns for clients, replacing traditional studio shoots.</li>
-      <li>Designed and built a client website.</li>
-      <li>In progress: an AI agent that automates stock ordering.</li></ul></div></div>
-    <div class="job"><time>Jul to Nov 2026</time><div><h3>Trainee Manager</h3><p class="org">Bunset &amp; Co., BT and EE campaign</p><ul>
-      <li>Delivered 10+ sales a week in an office making 100 to 150; tracked and coached a team of 2 to 3 to around 3 sales a week each.</li>
-      <li>Recruited 4 to 8 people a month and trained a new starter every week.</li></ul></div></div>
-    <div class="job"><time>Jul to Sep 2024</time><div><h3>IT &amp; ERP Intern</h3><p class="org">Kasrawy Group, Cairo</p><ul>
-      <li>Gathered requirements from every department for a live Oracle ERP implementation and owned the user acceptance testing documentation.</li>
-      <li>Supported process mapping, configuration and data migration across Logistics, Finance and HR.</li></ul></div></div>
-    <p class="earlier"><b>Earlier roles:</b> Retail Store Operator, Brighton (Sep 2025 to Jun 2026), running the store alone alongside full-time study, including stock and cash reconciliation. Customer Service on the TUI account, Transcom, Cairo (May to Sep 2025).</p>
-  </div>
-</div></section>
-
-<section class="band tinted" id="education"><div class="wrap two">
-  <div>
-    <h2>Education</h2>
-    <h3 style="margin-top:18px">BSc (Hons) Finance and Technology, 2:1</h3>
-    <p class="org" style="color:var(--mut);margin:4px 0 12px">University of Sussex, 2023 to 2026, 65% average</p>
-    <p>Dissertation (First-Class): ARDL time-series analysis of 132 monthly observations on mobile money and cash demand.</p>
-    <p style="margin-top:10px">Also studied: Further Programming, Applied Machine Learning, Computer Security, Fintech &amp; Financial Transformation.</p>
-    <p class="note" style="margin-top:14px">International Year One in Computing, Nottingham Trent International College, 2022 to 2023.</p>
-  </div>
-  <div>
-    <h3>Top module marks</h3>
-    <div class="marks" id="marks"></div>
-  </div>
-</div></section>
-
-<section class="band" id="skills"><div class="wrap two">
-  <div>
-    <h2>Skills</h2>
-    <div class="skills" id="skl"></div>
-  </div>
-  <div>
-    <h2>Certifications</h2>
-    <ul class="certs">
-      <li>AI Fluency: Framework &amp; Foundations<small>Anthropic Academy, 2026</small></li>
-      <li>Claude 101 and Claude Code 101<small>Anthropic Academy, 2026</small></li>
-      <li>Bloomberg Market Concepts<small>Bloomberg</small></li>
-    </ul>
-    <p class="note" style="margin-top:16px">Languages: English and Arabic (native).</p>
-  </div>
-</div></section>
-
 <footer class="band" id="contact"><div class="wrap">
   <div class="grid">
     <div>
@@ -331,11 +280,7 @@ footer .fine{font-size:13px;margin-top:36px;opacity:.8}
 <dialog id="zoom"><img id="zimg" alt=""><p><span id="zcap"></span><button type="button" id="zclose">Close</button></p></dialog>
 <script>
 {
-const marks=[["Databases",94],["Statistics & Econometrics",86],["Computer Networks",82],["Human-Computer Interaction",75],["Principles of Finance",74],["Trading Strategies",70]];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-document.getElementById('marks').innerHTML=marks.map(([m,v])=>`<div class="mk"><span>${esc(m)}</span><i style="width:${v}%"></i><b>${v}%</b></div>`).join('');
-const skills=[["Data and BI","SQL (CTEs, window functions, joins), Power BI (DAX, data modelling), Excel (advanced), dbt, DuckDB, MySQL"],["Analysis","Python (pandas, scikit-learn), statistics and time-series econometrics, data cleaning and validation"],["AI and automation","LLM APIs (Gemini), Claude, prompt engineering, AI agents, n8n, Make, REST APIs, JSON, Postman, Whisper"],["Engineering","Python, JavaScript, PHP, HTML/CSS, Git and GitHub, pytest, GitHub Actions CI, pydantic, reviewing AI-generated code"],["Finance tools","Bloomberg Terminal, LSEG Workspace"]];
-document.getElementById('skl').innerHTML=skills.map(([h,t])=>`<div><h3>${esc(h)}</h3><p>${esc(t)}</p></div>`).join('');
 
 const st=[["Collect","41,201 CI runs","from the GitHub API"],["Clean","7 data fixes","in 132 months of data"],["Model","dbt + DuckDB","22 data tests"],["Test","136 tests","run in CI on every push"],["Deliver","Dashboards, AI tools","and plain-English findings"]];
 const s=document.getElementById('pipesvg');
