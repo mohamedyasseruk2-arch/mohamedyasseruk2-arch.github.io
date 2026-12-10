@@ -273,7 +273,7 @@ footer .fine{font-size:13px;margin-top:36px;opacity:.8}
   <div class="small">
     <div><h3>Lloyds vs NatWest benchmarking</h3><p>Standardised both banks' financials into one format and compared income, ROE and capital ratios over 2021 to 2025, with charts. Excel, Orbis.</p></div>
     <div><h3>Secure web application</h3><p>bcrypt hashing, prepared statements, CSRF tokens, login lockout, validated uploads and admin-only access. PHP, MySQL.</p></div>
-    <div><h3>3D web application</h3><p>Interactive 3D showcase of three products (phone, earbuds, watch) with models I made in Blender, each with its own animation, plus wireframe, lighting and camera controls. JavaScript, Three.js, WebGL. <a href="https://mohamedyasseruk2-arch.github.io/3dapp/" target="_blank" rel="noopener">Try the live demo</a> · <a href="https://github.com/mohamedyasseruk2-arch/3dapp" target="_blank" rel="noopener">GitHub</a></p></div>
+    <div><h3>3D web application</h3><p>Interactive 3D showcase of three products (phone, earbuds, watch) with models I made in Blender, each with its own animation, plus wireframe, lighting and camera controls. JavaScript, Three.js, WebGL. <a href="https://mohamedyasseruk2-arch.github.io/3dapp/" target="_blank" rel="noopener">Try the live demo</a> · <a href="https://github.com/mohamedyasseruk2-arch/3dapp" target="_blank" rel="noopener">GitHub</a></p><div class="shots" id="d3shot" style="margin-top:12px;grid-template-columns:minmax(0,1fr)"></div></div>
   </div>
 </div></section>
 
@@ -332,6 +332,7 @@ const ro=new ResizeObserver(draw);ro.observe(s);
 const galleries={
 pbi:[["img/powerbi_page1.png","Power BI overview: 41,201 runs, failure and re-run rates, failure rate by workflow and by day"],["img/powerbi_page2.png","Power BI flaky jobs: why gate jobs are excluded, and flaky events by job family"],["img/powerbi_page3.png","Power BI recovery: how long main stays broken, by workflow"],["img/powerbi_page4.png","Power BI failure-risk model: actual failure rate by predicted risk band"],["img/flaky_jobs.png","Python chart: runs where a job failed then passed on re-run, with gate jobs shown in grey"]],
 clipshot:[["img/clip_generator.png","The Streamlit app: AI-suggested clips with scores, editable start and end times, hooks and export settings"]],
+d3shot:[["img/3d_iphone.png","The 3D viewer: phone model with its screen-wake animation"],["img/3d_wireframe.png","Earbuds model in wireframe mode, with the lighting controls open"]],
 cpishot:[["img/cpi_rebasing.png","Real currency in circulation, Kenya: raw CPI (two base years mixed) against the pipeline's rebased output"]]};
 const dz=document.getElementById('zoom'),zi=document.getElementById('zimg'),zc=document.getElementById('zcap');
 for(const[id,list]of Object.entries(galleries)){
