@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mohamed Ahmed Portfolio</title>
-<meta name="description" content="Mohamed Ahmed: Finance and Technology graduate in Manchester building data pipelines, Power BI dashboards and tested AI automations.">
-<meta property="og:title" content="Mohamed Ahmed: data and AI automation portfolio">
-<meta property="og:description" content="Finance and Technology graduate building data pipelines, Power BI dashboards and tested AI automations.">
+<meta name="description" content="Projects by Mohamed Ahmed: data pipelines, Power BI dashboards, AI automations and financial analysis.">
+<meta property="og:title" content="Mohamed Ahmed: projects">
+<meta property="og:description" content="Projects: data pipelines, Power BI dashboards, AI automations and financial analysis.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mohamedyasseruk2-arch.github.io/">
 <meta property="og:image" content="https://mohamedyasseruk2-arch.github.io/img/preview.png">
@@ -160,7 +160,6 @@ footer .fine{font-size:13px;margin-top:36px;opacity:.8}
 <nav aria-label="Sections"><div class="wrap">
   <b>Mohamed Ahmed</b>
   <a href="#projects">Projects</a>
-  <a href="#ai">How I build</a>
   <a href="#contact">Contact</a>
 </div></nav>
 
@@ -168,33 +167,20 @@ footer .fine{font-size:13px;margin-top:36px;opacity:.8}
   <div class="hero">
     <div>
       <h1>Mohamed Ahmed</h1>
-      <p class="role">Data, AI automation and fintech graduate, Manchester</p>
-      <p class="lede">Finance and Technology graduate (BSc Hons 2:1, University of Sussex, First-Class dissertation). I build workflow automations and AI agents, turn messy data into dashboards and plain-English findings, and test what I build: my four public GitHub projects carry 136 automated tests running in CI.</p>
+      <p class="role">Projects in data, AI automation and fintech</p>
     </div>
     <div class="links">
       <a class="btn main" href="https://github.com/mohamedyasseruk2-arch" target="_blank" rel="noopener">GitHub <span>mohamedyasseruk2-arch</span></a>
       <a class="btn" href="https://www.linkedin.com/in/mohamed-ahmed-874968397" target="_blank" rel="noopener">LinkedIn <span>mohamed-ahmed-874968397</span></a>
       <a class="btn" href="mailto:mohamedyasseruk2@gmail.com">Email <span>mohamedyasseruk2@gmail.com</span></a>
-      <a class="btn" href="Mohamed_Ahmed_CV.pdf" target="_blank" rel="noopener">Download CV <span>PDF</span></a>
-      <p class="rtw">Right to work in the UK until Oct 2028 (Graduate visa). Available to start immediately.</p>
     </div>
-  </div>
-
-  <div class="fig" id="pipe" role="img" aria-label="How my projects work, as a pipeline: collect data, clean it, model it, test it, then deliver a dashboard, finding or AI tool. Each stage is tagged with a real figure from one of my projects."><svg id="pipesvg"></svg></div>
-  <p class="figcap">The way I work, drawn as a pipeline. Every figure on it comes from one of the projects below.</p>
-
-  <div class="facts">
-    <div><strong>41,201</strong><span>CI runs pulled from the GitHub API and modelled in dbt</span></div>
-    <div><strong>136</strong><span>automated tests across four public projects</span></div>
-    <div><strong>48 of 48</strong><span>published dissertation statistics reproduced exactly</span></div>
-    <div><strong>3.5x</strong><span>failure rate of the riskiest 10% of runs my model flagged</span></div>
   </div>
 </div></header>
 
 <section class="band tinted" id="projects"><div class="wrap">
   <div class="sec-head">
     <h2>Projects</h2>
-    <p>Each one is public on GitHub with its code, tests and write-up. The numbers are taken from the repositories.</p>
+    <p>What I built, what I found, and the evidence: screenshots, charts, results and links to the code.</p>
   </div>
   <div class="projects">
     <article class="proj wide">
@@ -362,29 +348,16 @@ footer .fine{font-size:13px;margin-top:36px;opacity:.8}
 
 </div></section>
 
-<section class="band" id="ai"><div class="wrap">
-  <div class="sec-head"><h2>How I build with AI</h2><p>I use AI coding tools such as Claude Code to build faster, and I treat what they produce as a draft to verify, not a finished answer.</p></div>
-  <div class="ai">
-    <div><h3>Tests before trust</h3><p>My four public projects carry 136 automated tests that run in GitHub Actions on every push, so AI-written code has to pass the same checks as mine.</p></div>
-    <div><h3>Check the model's output</h3><p>In the clip generator, every Gemini answer is validated against a pydantic schema before the pipeline uses it, so a malformed reply fails loudly instead of producing a bad clip.</p></div>
-    <div><h3>Review, then fix</h3><p>Turning my machine learning coursework into a tested package exposed 4 bugs, including an error metric that made the reported results invalid. Each fix now has a regression test.</p></div>
-  </div>
-</div></section>
 
 <footer class="band" id="contact"><div class="wrap">
   <div class="grid">
-    <div>
-      <h2>Let's talk</h2>
-      <p>I'm looking for graduate roles in data, AI automation and fintech. Based in Manchester and available to start immediately.</p>
-    </div>
+    <h2>Contact</h2>
     <ul>
       <li><a href="mailto:mohamedyasseruk2@gmail.com">Email <span>mohamedyasseruk2@gmail.com</span></a></li>
       <li><a href="https://www.linkedin.com/in/mohamed-ahmed-874968397" target="_blank" rel="noopener">LinkedIn <span>mohamed-ahmed-874968397</span></a></li>
       <li><a href="https://github.com/mohamedyasseruk2-arch" target="_blank" rel="noopener">GitHub <span>mohamedyasseruk2-arch</span></a></li>
-      <li><a href="Mohamed_Ahmed_CV.pdf" target="_blank" rel="noopener">CV <span>Download PDF</span></a></li>
     </ul>
   </div>
-  <p class="fine">Mohamed Ahmed, Manchester, UK</p>
 </div></footer>
 
 <dialog id="zoom"><img id="zimg" alt=""><p><span id="zcap"></span><button type="button" id="zclose">Close</button></p></dialog>
@@ -392,28 +365,7 @@ footer .fine{font-size:13px;margin-top:36px;opacity:.8}
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
-const st=[["Collect","41,201 CI runs","from the GitHub API"],["Clean","7 data fixes","in 132 months of data"],["Model","dbt + DuckDB","22 data tests"],["Test","136 tests","run in CI on every push"],["Deliver","Dashboards, AI tools","and plain-English findings"]];
-const s=document.getElementById('pipesvg');
-const draw=()=>{
-  const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
-  const narrow=W<600,n=st.length;let pts;
-  if(!narrow){const m=90,y=H*0.42;pts=st.map((_,i)=>[m+i*(W-2*m)/(n-1),y+(i%2?-18:18)]);}
-  else{const x=46,m=46;pts=st.map((_,i)=>[x,m+i*(H-2*m)/(n-1)]);}
-  let d=`M${pts[0][0]},${pts[0][1]}`;
-  for(let i=1;i<n;i++){const[a,b]=pts[i-1],[c,e]=pts[i];d+=narrow?` L${c},${e}`:` C${(a+c)/2},${b} ${(a+c)/2},${e} ${c},${e}`;}
-  let h=`<path d="${d}" fill="none" stroke="var(--tint)" stroke-width="22" stroke-linecap="round"/><path d="${d}" fill="none" stroke="var(--teal)" stroke-width="4" stroke-linecap="round"/>`;
-  pts.forEach(([x,y],i)=>{
-    const[t,a,b]=st[i];const last=i===n-1;
-    h+=`<circle cx="${x}" cy="${y}" r="${last?17:13}" fill="${last?'var(--teal)':'var(--bg)'}" stroke="var(--teal)" stroke-width="4"/>`;
-    if(narrow){h+=`<text x="${x+32}" y="${y-10}" font-size="14" fill="var(--mut)">${esc(t)}</text><text x="${x+32}" y="${y+10}" font-size="18" font-weight="600" fill="var(--ink)">${esc(a)}</text><text x="${x+32}" y="${y+29}" font-size="14" fill="var(--mut)">${esc(b)}</text>`;}
-    else{const up=i%2===1,ty=up?y-44:y+44;const anc='middle';
-      h+=up?`<text x="${x}" y="${ty-40}" text-anchor="${anc}" font-size="14" fill="var(--mut)">${esc(t)}</text><text x="${x}" y="${ty-18}" text-anchor="${anc}" font-size="19" font-weight="600" fill="var(--ink)">${esc(a)}</text><text x="${x}" y="${ty}" text-anchor="${anc}" font-size="14" fill="var(--mut)">${esc(b)}</text>`
-        :`<text x="${x}" y="${ty}" text-anchor="${anc}" font-size="14" fill="var(--mut)">${esc(t)}</text><text x="${x}" y="${ty+22}" text-anchor="${anc}" font-size="19" font-weight="600" fill="var(--ink)">${esc(a)}</text><text x="${x}" y="${ty+40}" text-anchor="${anc}" font-size="14" fill="var(--mut)">${esc(b)}</text>`;}
-  });
-  h+=`<circle class="tok" r="7" fill="var(--teal)" style="offset-path:path('${d}')"/>`;
-  s.innerHTML=h;
-};
-const ro=new ResizeObserver(draw);ro.observe(s);
+
 const galleries={
 pbi:[["img/powerbi_page1.png","Power BI overview: 41,201 runs, failure and re-run rates, failure rate by workflow and by day"],["img/powerbi_page2.png","Power BI flaky jobs: why gate jobs are excluded, and flaky events by job family"],["img/powerbi_page3.png","Power BI recovery: how long main stays broken, by workflow"],["img/powerbi_page4.png","Power BI failure-risk model: actual failure rate by predicted risk band"],["img/flaky_jobs.png","Python chart: runs where a job failed then passed on re-run, with gate jobs shown in grey"]],
 clipshot:[["img/clip_generator.png","The Streamlit app: AI-suggested clips with scores, editable start and end times, hooks and export settings"]],
