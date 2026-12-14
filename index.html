@@ -271,31 +271,6 @@ footer .fine{font-size:13px;margin-top:36px;opacity:.8}
       </div>
     </article>
 
-    <article class="proj">
-      <h3>AI customer chatbot</h3>
-      <p class="find">An AI customer assistant for an online shop that answers shoppers on Telegram and WhatsApp, and hands the conversation to a human when it needs to.</p>
-      <ul class="stack"><li>n8n</li><li>Google Gemini</li><li>Telegram</li><li>WhatsApp</li></ul>
-      <ul class="pts">
-        <li>Built in n8n, powered by Google Gemini, answering shoppers' questions on Telegram and WhatsApp.</li>
-        <li>Includes an escalation option, so a customer can be passed to a member of the team.</li>
-      </ul>
-      <p class="note more">Personal project, 2026. The workflow isn't public; happy to walk through it in an interview.</p>
-    </article>
-
-    <article class="proj">
-      <h3>Secure web application</h3>
-      <p class="find">An antiques valuation site built security-first: customers upload photos of items, an admin manages the requests.</p>
-      <ul class="stack"><li>PHP</li><li>MySQL</li><li>Web security</li></ul>
-      <ul class="pts">
-        <li>Passwords hashed with bcrypt, and every database query uses prepared statements against SQL injection.</li>
-        <li>CSRF tokens on every form, and accounts lock after 5 failed logins.</li>
-        <li>Uploads checked by file type and by image content, so a renamed script can't get through.</li>
-        <li>Password reset through hashed security answers, and an admin-only dashboard for updating request status.</li>
-      </ul>
-      <div class="shots" id="sshot" style="grid-template-columns:minmax(0,1fr)"></div>
-      <p class="note more">University coursework, 2025. Code kept private; happy to walk through it.</p>
-    </article>
-
     <article class="proj wide">
       <div>
         <h3>Lloyds vs NatWest: performance and digital strategy</h3>
@@ -329,7 +304,21 @@ footer .fine{font-size:13px;margin-top:36px;opacity:.8}
       </div>
     </article>
 
-    <article class="proj" style="grid-column:1/-1">
+    <article class="proj">
+      <h3>Secure web application</h3>
+      <p class="find">An antiques valuation site built security-first: customers upload photos of items, an admin manages the requests.</p>
+      <ul class="stack"><li>PHP</li><li>MySQL</li><li>Web security</li></ul>
+      <ul class="pts">
+        <li>Passwords hashed with bcrypt, and every database query uses prepared statements against SQL injection.</li>
+        <li>CSRF tokens on every form, and accounts lock after 5 failed logins.</li>
+        <li>Uploads checked by file type and by image content, so a renamed script can't get through.</li>
+        <li>Password reset through hashed security answers, and an admin-only dashboard for updating request status.</li>
+      </ul>
+      <div class="shots" id="sshot" style="grid-template-columns:minmax(0,1fr)"></div>
+      <p class="note more">University coursework, 2025. Code kept private; happy to walk through it.</p>
+    </article>
+
+    <article class="proj">
       <h3>3D web application</h3>
       <p class="find">An interactive 3D showcase of three products, with every model made by me in Blender.</p>
       <ul class="stack"><li>JavaScript</li><li>Three.js</li><li>WebGL</li><li>Blender</li></ul>
@@ -338,7 +327,7 @@ footer .fine{font-size:13px;margin-top:36px;opacity:.8}
         <li>Viewer controls for wireframe, lighting, auto-rotate and front, side and top camera presets.</li>
         <li>Product details loaded from a JSON file, on a Bootstrap layout.</li>
       </ul>
-      <div class="shots" id="d3shot"></div>
+      <div class="shots" id="d3shot" style="grid-template-columns:minmax(0,1fr)"></div>
       <a class="badge" href="https://mohamedyasseruk2-arch.github.io/3dapp/" target="_blank" rel="noopener">Try the live demo</a>
       <a class="more" href="https://github.com/mohamedyasseruk2-arch/3dapp" target="_blank" rel="noopener">View on GitHub</a>
     </article>
